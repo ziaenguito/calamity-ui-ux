@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerts & Calamity - Residents</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <div class="header-title">
+                    <h1>Alerts & Calamity</h1>
+                    <p class="subtitle">Stay Informed & Safe</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Location Alert Filter -->
+        <section class="location-filter-section">
+            <div class="location-filter-card">
+                <div class="location-filter-content">
+                    <div class="location-info">
+                        <svg class="location-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span class="location-text">Location: Barangay San Juan, Purok 1</span>
+                    </div>
+                    <label class="alert-toggle">
+                        <input type="checkbox" class="alert-toggle-input" checked>
+                        <span class="alert-toggle-label">Alert On</span>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- URGENT ALERTS Section -->
+            <section class="alerts-section urgent-section">
+                <h2 class="section-title">
+                    <span class="section-badge urgent-badge">URGENT ALERTS</span>
+                </h2>
+
+                <!-- Urgent Alert Banner -->
+                <div class="urgent-alert-banner">
+                    <div class="urgent-banner-header">
+                        <span class="urgent-label">URGENT - Typhoon!</span>
+                        <span class="urgent-date">2024-01-15</span>
+                    </div>
+                    <h3 class="urgent-title">Typhoon Warning Signal #2</h3>
+                    <p class="urgent-description">Typhoon Carina approaching. Expect strong winds and heavy rains. Prepare emergency kits.</p>
+
+                    <!-- Safety Instructions Checklist -->
+                    <div class="safety-instructions">
+                        <h4 class="safety-title">Safety Instructions:</h4>
+                        <ul class="safety-checklist">
+                            <li class="safety-item">
+                                <input type="checkbox" id="safety-1" class="safety-checkbox">
+                                <label for="safety-1">Stay indoors and away from windows.</label>
+                            </li>
+                            <li class="safety-item">
+                                <input type="checkbox" id="safety-2" class="safety-checkbox">
+                                <label for="safety-2">Prepare emergency kits (food, medicines, flashlight).</label>
+                            </li>
+                            <li class="safety-item">
+                                <input type="checkbox" id="safety-3" class="safety-checkbox">
+                                <label for="safety-3">Know your evacuation route.</label>
+                            </li>
+                            <li class="safety-item">
+                                <input type="checkbox" id="safety-4" class="safety-checkbox">
+                                <label for="safety-4">Unplug electrical appliances.</label>
+                            </li>
+                            <li class="safety-item">
+                                <input type="checkbox" id="safety-5" class="safety-checkbox">
+                                <label for="safety-5">Monitor official weather updates.</label>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WARNINGS Section -->
+            <section class="alerts-section warnings-section">
+                <h2 class="section-title">
+                    <span class="section-badge warning-badge">WARNINGS</span>
+                </h2>
+
+                <div class="alerts-grid">
+                    <!-- Flood Warning Card -->
+                    <div class="alert-card warning-card">
+                        <div class="alert-header">
+                            <div class="alert-icon warning-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"></path>
+                                </svg>
+                            </div>
+                            <span class="alert-date">2024-01-14</span>
+                        </div>
+                        <h3 class="alert-title">Flood Advisory - Low-Lying Areas</h3>
+                        <p class="alert-description">Continuous rain may trigger flooding in Purok 1 and Purok 3 low-lying areas. Evacuate if needed.</p>
+                        <ul class="alert-tips">
+                            <li>Move to higher ground immediately.</li>
+                            <li>Do not walk in moving water.</li>
+                            <li>Avoid crossing flooded areas.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fire Warning Card -->
+                    <div class="alert-card warning-card">
+                        <div class="alert-header">
+                            <div class="alert-icon warning-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"></path>
+                                </svg>
+                            </div>
+                            <span class="alert-date">2024-01-13</span>
+                        </div>
+                        <h3 class="alert-title">Fire Safety Reminder</h3>
+                        <p class="alert-description">Dry season safety reminder. Avoid open fires. Report suspicious activities immediately.</p>
+                        <ul class="alert-tips">
+                            <li>Keep fire extinguishers accessible.</li>
+                            <li>Have an evacuation plan ready.</li>
+                            <li>Check electrical connections regularly.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- INFORMATION Section -->
+            <section class="alerts-section info-section">
+                <h2 class="section-title">
+                    <span class="section-badge info-badge">INFORMATION</span>
+                </h2>
+
+                <div class="alerts-grid">
+                    <!-- Info Card -->
+                    <div class="alert-card info-card">
+                        <div class="alert-header">
+                            <div class="alert-icon info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                                </svg>
+                            </div>
+                            <span class="alert-date">2024-01-12</span>
+                        </div>
+                        <h3 class="alert-title">Community Clean-Up Drive</h3>
+                        <p class="alert-description">Healthy barangay clean-up drive. All residents are encouraged to participate.</p>
+                        <ul class="alert-tips">
+                            <li>Date: January 20, 2024</li>
+                            <li>Time: 6:00 AM - 12:00 PM</li>
+                            <li>Location: Barangay Hall</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Emergency Contacts Section -->
+            <section class="emergency-contacts-section">
+                <h2 class="section-title">Emergency Contacts</h2>
+
+                <div class="contacts-grid">
+                    <!-- Barangay Hall -->
+                    <div class="contact-card">
+                        <div class="contact-header">
+                            <h3>Barangay Hall</h3>
+                        </div>
+                        <div class="contact-body">
+                            <p class="contact-phone">
+                                <strong>Phone:</strong> (02) 1234-5678
+                            </p>
+                            <p class="contact-address">
+                                <strong>Address:</strong> San Juan, Barangay Hall
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Emergency Services -->
+                    <div class="contact-card">
+                        <div class="contact-header">
+                            <h3>Emergency Services</h3>
+                        </div>
+                        <div class="contact-body">
+                            <p class="contact-phone">
+                                <strong>Police:</strong> 911
+                            </p>
+                            <p class="contact-phone">
+                                <strong>Fire:</strong> 999
+                            </p>
+                            <p class="contact-phone">
+                                <strong>Ambulance:</strong> 117
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Health Center -->
+                    <div class="contact-card">
+                        <div class="contact-header">
+                            <h3>Health Center</h3>
+                        </div>
+                        <div class="contact-body">
+                            <p class="contact-phone">
+                                <strong>Phone:</strong> (02) 8765-4321
+                            </p>
+                            <p class="contact-address">
+                                <strong>Hours:</strong> 24/7 Emergency
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Disaster Management -->
+                    <div class="contact-card">
+                        <div class="contact-header">
+                            <h3>Disaster Management</h3>
+                        </div>
+                        <div class="contact-body">
+                            <p class="contact-phone">
+                                <strong>Hotline:</strong> 1-800-RESCUE
+                            </p>
+                            <p class="contact-address">
+                                <strong>Available:</strong> 24 Hours
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
